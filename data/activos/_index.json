@@ -7,18 +7,18 @@
     "ultima_fecha": "2026-11-24"
   },
   "ACTINVR": {
-    "actualizado": "2026-11-27T23:46:21",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 1217,
+    "n_operaciones": 1218,
     "nombre": "ACTINVR",
-    "ultima_fecha": "2026-11-27"
+    "ultima_fecha": "2026-11-30"
   },
   "AGUA": {
-    "actualizado": "2026-11-27T23:46:21",
+    "actualizado": "2026-12-01T06:07:07",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 28285,
+    "n_operaciones": 28299,
     "nombre": "AGUA",
-    "ultima_fecha": "2026-11-26"
+    "ultima_fecha": "2026-11-27"
   },
   "ALFA": {
     "actualizado": "2026-11-04T18:02:50",
@@ -35,25 +35,25 @@
     "ultima_fecha": "2026-07-24"
   },
   "ALSEA": {
-    "actualizado": "2026-11-27T00:05:51",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 20029,
+    "n_operaciones": 20164,
     "nombre": "ALSEA",
-    "ultima_fecha": "2026-11-26"
+    "ultima_fecha": "2026-11-30"
   },
   "ALTERNA": {
-    "actualizado": "2026-11-25T23:52:49",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 622,
+    "n_operaciones": 623,
     "nombre": "ALTERNA",
-    "ultima_fecha": "2026-11-25"
+    "ultima_fecha": "2026-11-30"
   },
   "AMX": {
-    "actualizado": "2026-11-27T00:05:51",
+    "actualizado": "2026-12-01T06:07:07",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 24600,
+    "n_operaciones": 24612,
     "nombre": "AMX",
-    "ultima_fecha": "2026-11-26"
+    "ultima_fecha": "2026-11-30"
   },
   "ARA": {
     "actualizado": "2026-11-06T10:51:03",
@@ -203,11 +203,11 @@
     "ultima_fecha": "2026-11-23"
   },
   "FEXI": {
-    "actualizado": "2026-11-27T23:46:21",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-11-06T10:01:24",
-    "n_operaciones": 4146,
+    "n_operaciones": 4172,
     "nombre": "FEXI",
-    "ultima_fecha": "2026-11-27"
+    "ultima_fecha": "2026-11-30"
   },
   "FIBRAHD": {
     "actualizado": "2026-11-06T10:12:22",
@@ -266,11 +266,11 @@
     "ultima_fecha": "2022-06-27"
   },
   "FPLUS": {
-    "actualizado": "2026-11-25T00:07:19",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-11-06T09:58:24",
-    "n_operaciones": 10028,
+    "n_operaciones": 10035,
     "nombre": "FPLUS",
-    "ultima_fecha": "2026-11-24"
+    "ultima_fecha": "2026-11-30"
   },
   "FRAGUA": {
     "actualizado": "2026-11-06T10:51:06",
@@ -315,11 +315,11 @@
     "ultima_fecha": "2026-10-28"
   },
   "GCC": {
-    "actualizado": "2026-11-27T00:05:51",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 84323,
+    "n_operaciones": 84521,
     "nombre": "GCC",
-    "ultima_fecha": "2026-11-26"
+    "ultima_fecha": "2026-11-27"
   },
   "GENTERA": {
     "actualizado": "2026-11-04T20:22:35",
@@ -385,11 +385,11 @@
     "ultima_fecha": "2025-03-12"
   },
   "HERDEZ": {
-    "actualizado": "2026-11-25T23:52:49",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 2243,
+    "n_operaciones": 2257,
     "nombre": "HERDEZ",
-    "ultima_fecha": "2026-11-25"
+    "ultima_fecha": "2026-11-30"
   },
   "HOTEL": {
     "actualizado": "2026-11-04T22:58:27",
@@ -434,11 +434,11 @@
     "ultima_fecha": "2026-09-04"
   },
   "LAB": {
-    "actualizado": "2026-11-25T23:52:49",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 54030,
+    "n_operaciones": 54102,
     "nombre": "LAB",
-    "ultima_fecha": "2026-11-25"
+    "ultima_fecha": "2026-11-30"
   },
   "LACOMER": {
     "actualizado": "2026-11-19T22:48:58",
@@ -469,11 +469,11 @@
     "ultima_fecha": "2025-12-19"
   },
   "MEGA": {
-    "actualizado": "2026-11-27T00:05:50",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 8209,
+    "n_operaciones": 8237,
     "nombre": "MEGA",
-    "ultima_fecha": "2026-11-25"
+    "ultima_fecha": "2026-11-27"
   },
   "MONEX": {
     "actualizado": "2026-11-04T18:19:19",
@@ -483,11 +483,11 @@
     "ultima_fecha": "2022-07-29"
   },
   "NEMAK": {
-    "actualizado": "2026-11-27T23:46:21",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 512,
+    "n_operaciones": 513,
     "nombre": "NEMAK",
-    "ultima_fecha": "2026-11-26"
+    "ultima_fecha": "2026-11-27"
   },
   "NEXT": {
     "actualizado": "2026-11-27T23:46:21",
@@ -497,11 +497,11 @@
     "ultima_fecha": "2026-11-27"
   },
   "ORBIA": {
-    "actualizado": "2026-11-27T00:05:51",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 22580,
+    "n_operaciones": 22642,
     "nombre": "ORBIA",
-    "ultima_fecha": "2026-11-26"
+    "ultima_fecha": "2026-11-30"
   },
   "PASA": {
     "actualizado": "2026-11-04T19:56:57",
@@ -511,11 +511,11 @@
     "ultima_fecha": "2023-05-15"
   },
   "PINFRA": {
-    "actualizado": "2026-11-27T23:46:21",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 51314,
+    "n_operaciones": 51526,
     "nombre": "PINFRA",
-    "ultima_fecha": "2026-11-26"
+    "ultima_fecha": "2026-11-27"
   },
   "PV": {
     "actualizado": "2026-09-30T22:00:15",
@@ -525,11 +525,11 @@
     "ultima_fecha": "2026-06-18"
   },
   "Q": {
-    "actualizado": "2026-11-27T00:05:51",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 127473,
+    "n_operaciones": 127564,
     "nombre": "Q",
-    "ultima_fecha": "2026-11-25"
+    "ultima_fecha": "2026-11-27"
   },
   "R": {
     "actualizado": "2026-11-11T22:14:14",
@@ -574,18 +574,18 @@
     "ultima_fecha": "2023-10-02"
   },
   "SPORT": {
-    "actualizado": "2026-11-27T23:46:21",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 3089,
+    "n_operaciones": 3180,
     "nombre": "SPORT",
-    "ultima_fecha": "2026-11-27"
+    "ultima_fecha": "2026-11-30"
   },
   "STORAGE": {
-    "actualizado": "2026-11-27T23:46:21",
+    "actualizado": "2026-12-01T06:07:08",
     "creado": "2026-11-06T09:58:28",
-    "n_operaciones": 399,
+    "n_operaciones": 400,
     "nombre": "STORAGE",
-    "ultima_fecha": "2026-11-27"
+    "ultima_fecha": "2026-11-30"
   },
   "TLEVISA": {
     "actualizado": "2026-11-06T10:51:13",
@@ -630,11 +630,11 @@
     "ultima_fecha": "2026-11-12"
   },
   "VISTA": {
-    "actualizado": "2026-11-25T23:52:49",
+    "actualizado": "2026-12-01T06:07:07",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 116,
+    "n_operaciones": 117,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-11-25"
+    "ultima_fecha": "2026-11-27"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",
