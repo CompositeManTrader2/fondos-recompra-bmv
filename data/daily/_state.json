@@ -1,8 +1,29 @@
 {
-  "last_hit_id": 1608256,
+  "last_hit_id": 1608457,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-01T06:09:06+00:00",
+  "last_run_utc": "2026-12-01T19:53:41+00:00",
   "runs": [
+    {
+      "utc": "2026-12-01T19:53:41+00:00",
+      "inicio_id": 1607457,
+      "fin_id": 1610056,
+      "ids_revisados": 2547,
+      "pdfs_encontrados": 6,
+      "docs_nuevos": 6,
+      "ops_nuevas": 372,
+      "errores_red": 5,
+      "sin_tabla": 0,
+      "emisoras": [
+        "AGUA",
+        "GCC",
+        "NEMAK",
+        "NEXT",
+        "PINFRA",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 284.5
+    },
     {
       "utc": "2026-12-01T06:09:06+00:00",
       "inicio_id": 1607179,
@@ -1530,30 +1551,14 @@
       ],
       "abortado": null,
       "duracion_s": 289.6
-    },
-    {
-      "utc": "2026-10-20T19:35:03+00:00",
-      "inicio_id": 1595474,
-      "fin_id": 1597873,
-      "ids_revisados": 2394,
-      "pdfs_encontrados": 1,
-      "docs_nuevos": 1,
-      "ops_nuevas": 1,
-      "errores_red": 12,
-      "sin_tabla": 0,
-      "emisoras": [
-        "ICH"
-      ],
-      "abortado": null,
-      "duracion_s": 280.0
     }
   ],
   "ids_error": [
-    1609591,
-    1609592,
-    1609593,
-    1609594,
-    1609596
+    1609864,
+    1609870,
+    1609871,
+    1609872,
+    1609874
   ],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
