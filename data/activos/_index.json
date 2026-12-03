@@ -203,11 +203,11 @@
     "ultima_fecha": "2026-11-23"
   },
   "FEXI": {
-    "actualizado": "2026-12-02T13:16:38",
+    "actualizado": "2026-12-03T17:30:32",
     "creado": "2026-11-06T10:01:24",
-    "n_operaciones": 4186,
+    "n_operaciones": 4199,
     "nombre": "FEXI",
-    "ultima_fecha": "2026-12-01"
+    "ultima_fecha": "2026-12-02"
   },
   "FIBRAHD": {
     "actualizado": "2026-11-06T10:12:22",
@@ -315,11 +315,11 @@
     "ultima_fecha": "2026-10-28"
   },
   "GCC": {
-    "actualizado": "2026-12-03T01:01:29",
+    "actualizado": "2026-12-03T17:30:32",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 85056,
+    "n_operaciones": 85080,
     "nombre": "GCC",
-    "ultima_fecha": "2026-12-01"
+    "ultima_fecha": "2026-12-02"
   },
   "GENTERA": {
     "actualizado": "2026-11-04T20:22:35",
@@ -511,11 +511,11 @@
     "ultima_fecha": "2023-05-15"
   },
   "PINFRA": {
-    "actualizado": "2026-12-03T01:01:29",
+    "actualizado": "2026-12-03T17:30:32",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 51697,
+    "n_operaciones": 51795,
     "nombre": "PINFRA",
-    "ultima_fecha": "2026-12-01"
+    "ultima_fecha": "2026-12-02"
   },
   "PV": {
     "actualizado": "2026-09-30T22:00:15",
@@ -630,11 +630,11 @@
     "ultima_fecha": "2026-12-02"
   },
   "VISTA": {
-    "actualizado": "2026-12-03T01:01:29",
+    "actualizado": "2026-12-03T17:30:32",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 119,
+    "n_operaciones": 120,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-12-01"
+    "ultima_fecha": "2026-12-02"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",
