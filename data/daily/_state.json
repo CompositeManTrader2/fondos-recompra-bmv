@@ -1,8 +1,35 @@
 {
-  "last_hit_id": 1608550,
+  "last_hit_id": 1608860,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-02T13:17:53+00:00",
+  "last_run_utc": "2026-12-03T01:02:45+00:00",
   "runs": [
+    {
+      "utc": "2026-12-03T01:02:45+00:00",
+      "inicio_id": 1607751,
+      "fin_id": 1610550,
+      "ids_revisados": 2748,
+      "pdfs_encontrados": 14,
+      "docs_nuevos": 14,
+      "ops_nuevas": 838,
+      "errores_red": 2,
+      "sin_tabla": 0,
+      "emisoras": [
+        "ACTINVR",
+        "GCC",
+        "HERDEZ",
+        "MEGA",
+        "NEMAK",
+        "NEXT",
+        "ORBIA",
+        "PINFRA",
+        "Q",
+        "SPORT",
+        "VINTE",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 295.5
+    },
     {
       "utc": "2026-12-02T13:17:53+00:00",
       "inicio_id": 1607658,
@@ -1543,29 +1570,11 @@
       ],
       "abortado": null,
       "duracion_s": 287.0
-    },
-    {
-      "utc": "2026-10-21T19:33:52+00:00",
-      "inicio_id": 1595743,
-      "fin_id": 1598342,
-      "ids_revisados": 2597,
-      "pdfs_encontrados": 1,
-      "docs_nuevos": 1,
-      "ops_nuevas": 35,
-      "errores_red": 13,
-      "sin_tabla": 0,
-      "emisoras": [
-        "PINFRA"
-      ],
-      "abortado": null,
-      "duracion_s": 286.9
     }
   ],
   "ids_error": [
-    1610003,
-    1610005,
-    1610006,
-    1610007
+    1610237,
+    1610240
   ],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
