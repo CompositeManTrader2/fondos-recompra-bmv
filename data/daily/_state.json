@@ -1,8 +1,36 @@
 {
-  "last_hit_id": 1609265,
+  "last_hit_id": 1609556,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-04T03:36:56+00:00",
+  "last_run_utc": "2026-12-04T22:47:20+00:00",
   "runs": [
+    {
+      "utc": "2026-12-04T22:47:20+00:00",
+      "inicio_id": 1608466,
+      "fin_id": 1611065,
+      "ids_revisados": 2563,
+      "pdfs_encontrados": 13,
+      "docs_nuevos": 13,
+      "ops_nuevas": 567,
+      "errores_red": 4,
+      "sin_tabla": 0,
+      "emisoras": [
+        "AMX",
+        "FEXI",
+        "GCC",
+        "GMEXICO",
+        "ICH",
+        "LAB",
+        "NEXT",
+        "PINFRA",
+        "Q",
+        "SIMEC",
+        "SPORT",
+        "STORAGE",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 283.3
+    },
     {
       "utc": "2026-12-04T03:36:56+00:00",
       "inicio_id": 1608274,
@@ -1560,33 +1588,13 @@
       ],
       "abortado": null,
       "duracion_s": 271.6
-    },
-    {
-      "utc": "2026-10-23T07:57:11+00:00",
-      "inicio_id": 1596368,
-      "fin_id": 1598967,
-      "ids_revisados": 2605,
-      "pdfs_encontrados": 6,
-      "docs_nuevos": 6,
-      "ops_nuevas": 673,
-      "errores_red": 5,
-      "sin_tabla": 0,
-      "emisoras": [
-        "ALSEA",
-        "AMX",
-        "GMEXICO",
-        "LAB"
-      ],
-      "abortado": null,
-      "duracion_s": 291.3
     }
   ],
   "ids_error": [
-    1610647,
-    1610648,
-    1610649,
-    1610650,
-    1610651
+    1610851,
+    1610853,
+    1610854,
+    1610855
   ],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
