@@ -1,8 +1,24 @@
 {
-  "last_hit_id": 1609556,
+  "last_hit_id": 1609568,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-04T22:47:20+00:00",
+  "last_run_utc": "2026-12-05T11:10:46+00:00",
   "runs": [
+    {
+      "utc": "2026-12-05T11:10:46+00:00",
+      "inicio_id": 1608757,
+      "fin_id": 1611156,
+      "ids_revisados": 2365,
+      "pdfs_encontrados": 1,
+      "docs_nuevos": 1,
+      "ops_nuevas": 2,
+      "errores_red": 0,
+      "sin_tabla": 0,
+      "emisoras": [
+        "ACTINVR"
+      ],
+      "abortado": null,
+      "duracion_s": 289.9
+    },
     {
       "utc": "2026-12-04T22:47:20+00:00",
       "inicio_id": 1608466,
@@ -1569,33 +1585,9 @@
       ],
       "abortado": null,
       "duracion_s": 270.1
-    },
-    {
-      "utc": "2026-10-23T19:32:46+00:00",
-      "inicio_id": 1596469,
-      "fin_id": 1599068,
-      "ids_revisados": 2587,
-      "pdfs_encontrados": 4,
-      "docs_nuevos": 4,
-      "ops_nuevas": 311,
-      "errores_red": 18,
-      "sin_tabla": 0,
-      "emisoras": [
-        "GMEXICO",
-        "HERDEZ",
-        "NEMAK",
-        "Q"
-      ],
-      "abortado": null,
-      "duracion_s": 271.6
     }
   ],
-  "ids_error": [
-    1610851,
-    1610853,
-    1610854,
-    1610855
-  ],
+  "ids_error": [],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
   "backfill_completo_utc": "2026-11-05T10:26:04+00:00"
