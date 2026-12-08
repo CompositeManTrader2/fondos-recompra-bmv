@@ -1,8 +1,25 @@
 {
-  "last_hit_id": 1609855,
+  "last_hit_id": 1609917,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-08T04:40:24+00:00",
+  "last_run_utc": "2026-12-08T13:42:04+00:00",
   "runs": [
+    {
+      "utc": "2026-12-08T13:42:04+00:00",
+      "inicio_id": 1609056,
+      "fin_id": 1611455,
+      "ids_revisados": 2354,
+      "pdfs_encontrados": 2,
+      "docs_nuevos": 2,
+      "ops_nuevas": 2,
+      "errores_red": 0,
+      "sin_tabla": 0,
+      "emisoras": [
+        "NEMAK",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 275.5
+    },
     {
       "utc": "2026-12-08T04:40:24+00:00",
       "inicio_id": 1608769,
@@ -1575,25 +1592,6 @@
       ],
       "abortado": null,
       "duracion_s": 276.2
-    },
-    {
-      "utc": "2026-10-26T20:45:47+00:00",
-      "inicio_id": 1596803,
-      "fin_id": 1599402,
-      "ids_revisados": 2581,
-      "pdfs_encontrados": 4,
-      "docs_nuevos": 4,
-      "ops_nuevas": 14,
-      "errores_red": 14,
-      "sin_tabla": 0,
-      "emisoras": [
-        "ALTERNA",
-        "HERDEZ",
-        "NEMAK",
-        "PINFRA"
-      ],
-      "abortado": null,
-      "duracion_s": 288.7
     }
   ],
   "ids_error": [],
