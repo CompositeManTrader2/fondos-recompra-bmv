@@ -315,11 +315,11 @@
     "ultima_fecha": "2026-12-07"
   },
   "GCC": {
-    "actualizado": "2026-12-09T01:28:59",
+    "actualizado": "2026-12-09T15:25:33",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 85241,
+    "n_operaciones": 85327,
     "nombre": "GCC",
-    "ultima_fecha": "2026-12-07"
+    "ultima_fecha": "2026-12-08"
   },
   "GENTERA": {
     "actualizado": "2026-11-04T20:22:35",
@@ -399,11 +399,11 @@
     "ultima_fecha": "2024-05-23"
   },
   "ICH": {
-    "actualizado": "2026-12-08T04:38:31",
+    "actualizado": "2026-12-09T15:25:33",
     "creado": "2026-05-15T16:39:50",
-    "n_operaciones": 6719,
+    "n_operaciones": 6720,
     "nombre": "ICH",
-    "ultima_fecha": "2026-12-04"
+    "ultima_fecha": "2026-12-08"
   },
   "IDEAL": {
     "actualizado": "2026-11-18T23:03:42",
@@ -483,7 +483,7 @@
     "ultima_fecha": "2022-07-29"
   },
   "NEMAK": {
-    "actualizado": "2026-12-08T13:40:49",
+    "actualizado": "2026-12-09T15:25:33",
     "creado": "2026-09-30T18:57:10",
     "n_operaciones": 519,
     "nombre": "NEMAK",
@@ -546,11 +546,11 @@
     "ultima_fecha": "2026-06-12"
   },
   "SIMEC": {
-    "actualizado": "2026-12-08T04:38:31",
+    "actualizado": "2026-12-09T15:25:33",
     "creado": "2026-05-15T17:12:53",
-    "n_operaciones": 2858,
+    "n_operaciones": 2860,
     "nombre": "SIMEC",
-    "ultima_fecha": "2026-12-04"
+    "ultima_fecha": "2026-12-08"
   },
   "SITES": {
     "actualizado": "2026-11-04T16:20:10",
@@ -630,11 +630,11 @@
     "ultima_fecha": "2026-12-04"
   },
   "VISTA": {
-    "actualizado": "2026-12-08T13:40:49",
+    "actualizado": "2026-12-09T15:25:33",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 123,
+    "n_operaciones": 124,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-12-07"
+    "ultima_fecha": "2026-12-08"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",

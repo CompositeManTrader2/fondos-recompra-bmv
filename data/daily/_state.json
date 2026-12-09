@@ -1,8 +1,28 @@
 {
-  "last_hit_id": 1610144,
+  "last_hit_id": 1610254,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-09T01:30:52+00:00",
+  "last_run_utc": "2026-12-09T15:27:26+00:00",
   "runs": [
+    {
+      "utc": "2026-12-09T15:27:26+00:00",
+      "inicio_id": 1609345,
+      "fin_id": 1611944,
+      "ids_revisados": 2562,
+      "pdfs_encontrados": 5,
+      "docs_nuevos": 5,
+      "ops_nuevas": 91,
+      "errores_red": 6,
+      "sin_tabla": 0,
+      "emisoras": [
+        "GCC",
+        "ICH",
+        "NEMAK",
+        "SIMEC",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 281.5
+    },
     {
       "utc": "2026-12-09T01:30:52+00:00",
       "inicio_id": 1609118,
@@ -1582,32 +1602,15 @@
       ],
       "abortado": null,
       "duracion_s": 281.5
-    },
-    {
-      "utc": "2026-10-27T20:17:13+00:00",
-      "inicio_id": 1597017,
-      "fin_id": 1599616,
-      "ids_revisados": 2583,
-      "pdfs_encontrados": 4,
-      "docs_nuevos": 4,
-      "ops_nuevas": 188,
-      "errores_red": 12,
-      "sin_tabla": 0,
-      "emisoras": [
-        "GMEXICO",
-        "GRUMA",
-        "HERDEZ",
-        "PINFRA"
-      ],
-      "abortado": null,
-      "duracion_s": 301.5
     }
   ],
   "ids_error": [
-    1611425,
-    1611426,
-    1611428,
-    1611429
+    1611702,
+    1611704,
+    1611708,
+    1611710,
+    1611711,
+    1611712
   ],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
