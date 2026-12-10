@@ -1,8 +1,38 @@
 {
-  "last_hit_id": 1610254,
+  "last_hit_id": 1610554,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-09T15:27:26+00:00",
+  "last_run_utc": "2026-12-10T06:00:42+00:00",
   "runs": [
+    {
+      "utc": "2026-12-10T06:00:42+00:00",
+      "inicio_id": 1609455,
+      "fin_id": 1612054,
+      "ids_revisados": 2561,
+      "pdfs_encontrados": 17,
+      "docs_nuevos": 17,
+      "ops_nuevas": 427,
+      "errores_red": 3,
+      "sin_tabla": 0,
+      "emisoras": [
+        "ACTINVR",
+        "AGUA",
+        "ALSEA",
+        "ALTERNA",
+        "FEXI",
+        "FPLUS",
+        "GCC",
+        "LAB",
+        "LAMOSA",
+        "NEMAK",
+        "NEXT",
+        "PINFRA",
+        "Q",
+        "SPORT",
+        "VINTE"
+      ],
+      "abortado": null,
+      "duracion_s": 294.7
+    },
     {
       "utc": "2026-12-09T15:27:26+00:00",
       "inicio_id": 1609345,
@@ -1580,37 +1610,12 @@
       ],
       "abortado": null,
       "duracion_s": 324.1
-    },
-    {
-      "utc": "2026-10-28T08:58:58+00:00",
-      "inicio_id": 1597299,
-      "fin_id": 1599898,
-      "ids_revisados": 2588,
-      "pdfs_encontrados": 7,
-      "docs_nuevos": 7,
-      "ops_nuevas": 569,
-      "errores_red": 16,
-      "sin_tabla": 0,
-      "emisoras": [
-        "ALSEA",
-        "AMX",
-        "BIMBO",
-        "GMEXICO",
-        "LAB",
-        "NEMAK",
-        "Q"
-      ],
-      "abortado": null,
-      "duracion_s": 281.5
     }
   ],
   "ids_error": [
-    1611702,
-    1611704,
-    1611708,
-    1611710,
-    1611711,
-    1611712
+    1611799,
+    1611801,
+    1611802
   ],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
