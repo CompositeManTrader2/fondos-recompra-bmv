@@ -483,7 +483,7 @@
     "ultima_fecha": "2022-07-29"
   },
   "NEMAK": {
-    "actualizado": "2026-12-10T05:58:47",
+    "actualizado": "2026-12-10T17:13:20",
     "creado": "2026-09-30T18:57:10",
     "n_operaciones": 519,
     "nombre": "NEMAK",
@@ -630,11 +630,11 @@
     "ultima_fecha": "2026-12-09"
   },
   "VISTA": {
-    "actualizado": "2026-12-09T15:25:33",
+    "actualizado": "2026-12-10T17:13:20",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 124,
+    "n_operaciones": 125,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-12-08"
+    "ultima_fecha": "2026-12-09"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",

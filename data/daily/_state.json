@@ -1,8 +1,25 @@
 {
-  "last_hit_id": 1610554,
+  "last_hit_id": 1610614,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-10T06:00:42+00:00",
+  "last_run_utc": "2026-12-10T17:14:29+00:00",
   "runs": [
+    {
+      "utc": "2026-12-10T17:14:29+00:00",
+      "inicio_id": 1609755,
+      "fin_id": 1612154,
+      "ids_revisados": 2356,
+      "pdfs_encontrados": 2,
+      "docs_nuevos": 2,
+      "ops_nuevas": 2,
+      "errores_red": 0,
+      "sin_tabla": 0,
+      "emisoras": [
+        "NEMAK",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 178.5
+    },
     {
       "utc": "2026-12-10T06:00:42+00:00",
       "inicio_id": 1609455,
@@ -1588,35 +1605,9 @@
       ],
       "abortado": null,
       "duracion_s": 298.9
-    },
-    {
-      "utc": "2026-10-28T20:34:21+00:00",
-      "inicio_id": 1597503,
-      "fin_id": 1600702,
-      "ids_revisados": 3189,
-      "pdfs_encontrados": 7,
-      "docs_nuevos": 7,
-      "ops_nuevas": 626,
-      "errores_red": 15,
-      "sin_tabla": 0,
-      "emisoras": [
-        "GMEXICO",
-        "GRUMA",
-        "HERDEZ",
-        "LAB",
-        "PINFRA",
-        "Q",
-        "SPORT"
-      ],
-      "abortado": null,
-      "duracion_s": 324.1
     }
   ],
-  "ids_error": [
-    1611799,
-    1611801,
-    1611802
-  ],
+  "ids_error": [],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
   "backfill_completo_utc": "2026-11-05T10:26:04+00:00"
