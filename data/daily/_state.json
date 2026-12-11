@@ -1,8 +1,38 @@
 {
-  "last_hit_id": 1610614,
+  "last_hit_id": 1610935,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-10T17:14:29+00:00",
+  "last_run_utc": "2026-12-11T07:52:36+00:00",
   "runs": [
+    {
+      "utc": "2026-12-11T07:52:36+00:00",
+      "inicio_id": 1609815,
+      "fin_id": 1612614,
+      "ids_revisados": 2756,
+      "pdfs_encontrados": 17,
+      "docs_nuevos": 17,
+      "ops_nuevas": 407,
+      "errores_red": 0,
+      "sin_tabla": 0,
+      "emisoras": [
+        "ALSEA",
+        "AMX",
+        "CMOCTEZ",
+        "GCARSO",
+        "GCC",
+        "HERDEZ",
+        "IDEAL",
+        "KIMBER",
+        "LAB",
+        "MEGA",
+        "NEMAK",
+        "NEXT",
+        "Q",
+        "SPORT",
+        "VINTE"
+      ],
+      "abortado": null,
+      "duracion_s": 407.4
+    },
     {
       "utc": "2026-12-10T17:14:29+00:00",
       "inicio_id": 1609755,
@@ -1584,27 +1614,6 @@
       ],
       "abortado": null,
       "duracion_s": 305.4
-    },
-    {
-      "utc": "2026-10-29T08:54:04+00:00",
-      "inicio_id": 1598337,
-      "fin_id": 1601136,
-      "ids_revisados": 2808,
-      "pdfs_encontrados": 6,
-      "docs_nuevos": 6,
-      "ops_nuevas": 120,
-      "errores_red": 12,
-      "sin_tabla": 0,
-      "emisoras": [
-        "ALSEA",
-        "ALTERNA",
-        "AMX",
-        "GCARSO",
-        "GMEXICO",
-        "NEMAK"
-      ],
-      "abortado": null,
-      "duracion_s": 298.9
     }
   ],
   "ids_error": [],
