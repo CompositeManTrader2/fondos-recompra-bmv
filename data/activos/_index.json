@@ -203,11 +203,11 @@
     "ultima_fecha": "2026-11-23"
   },
   "FEXI": {
-    "actualizado": "2026-12-10T05:58:46",
+    "actualizado": "2026-12-11T18:39:55",
     "creado": "2026-11-06T10:01:24",
-    "n_operaciones": 4289,
+    "n_operaciones": 4296,
     "nombre": "FEXI",
-    "ultima_fecha": "2026-12-09"
+    "ultima_fecha": "2026-12-10"
   },
   "FIBRAHD": {
     "actualizado": "2026-11-06T10:12:22",
@@ -546,11 +546,11 @@
     "ultima_fecha": "2026-06-12"
   },
   "SIMEC": {
-    "actualizado": "2026-12-09T15:25:33",
+    "actualizado": "2026-12-11T18:39:55",
     "creado": "2026-05-15T17:12:53",
-    "n_operaciones": 2860,
+    "n_operaciones": 2861,
     "nombre": "SIMEC",
-    "ultima_fecha": "2026-12-08"
+    "ultima_fecha": "2026-12-10"
   },
   "SITES": {
     "actualizado": "2026-11-04T16:20:10",
@@ -630,11 +630,11 @@
     "ultima_fecha": "2026-12-10"
   },
   "VISTA": {
-    "actualizado": "2026-12-10T17:13:20",
+    "actualizado": "2026-12-11T18:39:55",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 125,
+    "n_operaciones": 126,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-12-09"
+    "ultima_fecha": "2026-12-10"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",

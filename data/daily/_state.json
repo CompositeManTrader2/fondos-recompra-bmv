@@ -1,8 +1,26 @@
 {
-  "last_hit_id": 1610935,
+  "last_hit_id": 1611303,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-11T07:52:36+00:00",
+  "last_run_utc": "2026-12-11T18:41:11+00:00",
   "runs": [
+    {
+      "utc": "2026-12-11T18:41:11+00:00",
+      "inicio_id": 1610136,
+      "fin_id": 1612935,
+      "ids_revisados": 2757,
+      "pdfs_encontrados": 3,
+      "docs_nuevos": 3,
+      "ops_nuevas": 9,
+      "errores_red": 0,
+      "sin_tabla": 0,
+      "emisoras": [
+        "FEXI",
+        "SIMEC",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 330.5
+    },
     {
       "utc": "2026-12-11T07:52:36+00:00",
       "inicio_id": 1609815,
@@ -1591,29 +1609,6 @@
       ],
       "abortado": null,
       "duracion_s": 288.3
-    },
-    {
-      "utc": "2026-10-29T20:32:56+00:00",
-      "inicio_id": 1598742,
-      "fin_id": 1601541,
-      "ids_revisados": 2799,
-      "pdfs_encontrados": 8,
-      "docs_nuevos": 8,
-      "ops_nuevas": 218,
-      "errores_red": 18,
-      "sin_tabla": 0,
-      "emisoras": [
-        "ALSEA",
-        "ALTERNA",
-        "GRUMA",
-        "LAB",
-        "LIVEPOL",
-        "PINFRA",
-        "SPORT",
-        "VINTE"
-      ],
-      "abortado": null,
-      "duracion_s": 305.4
     }
   ],
   "ids_error": [],
