@@ -1,8 +1,22 @@
 {
   "last_hit_id": 1611303,
-  "frontier_gap": 3000,
-  "last_run_utc": "2026-12-12T08:05:40+00:00",
+  "frontier_gap": 6000,
+  "last_run_utc": "2026-12-12T17:30:11+00:00",
   "runs": [
+    {
+      "utc": "2026-12-12T17:30:11+00:00",
+      "inicio_id": 1610504,
+      "fin_id": 1614303,
+      "ids_revisados": 3771,
+      "pdfs_encontrados": 0,
+      "docs_nuevos": 0,
+      "ops_nuevas": 0,
+      "errores_red": 0,
+      "sin_tabla": 0,
+      "emisoras": [],
+      "abortado": null,
+      "duracion_s": 908.7
+    },
     {
       "utc": "2026-12-12T08:05:40+00:00",
       "inicio_id": 1610504,
@@ -1588,25 +1602,9 @@
       ],
       "abortado": null,
       "duracion_s": 592.8
-    },
-    {
-      "utc": "2026-10-30T20:59:44+00:00",
-      "inicio_id": 1599236,
-      "fin_id": 0,
-      "ids_revisados": 209,
-      "pdfs_encontrados": 0,
-      "docs_nuevos": 0,
-      "ops_nuevas": 0,
-      "errores_red": 209,
-      "sin_tabla": 0,
-      "emisoras": [],
-      "abortado": "BMV no responde (≥50 % errores en IDs 1,599,236+)",
-      "duracion_s": 3551.6
     }
   ],
-  "ids_error": [
-    1611060
-  ],
+  "ids_error": [],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
   "backfill_completo_utc": "2026-11-05T10:26:04+00:00"
