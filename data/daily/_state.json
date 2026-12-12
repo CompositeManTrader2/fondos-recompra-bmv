@@ -1,8 +1,22 @@
 {
   "last_hit_id": 1611303,
-  "frontier_gap": 1500,
-  "last_run_utc": "2026-12-11T18:41:11+00:00",
+  "frontier_gap": 3000,
+  "last_run_utc": "2026-12-12T08:05:40+00:00",
   "runs": [
+    {
+      "utc": "2026-12-12T08:05:40+00:00",
+      "inicio_id": 1610504,
+      "fin_id": 1612903,
+      "ids_revisados": 2370,
+      "pdfs_encontrados": 0,
+      "docs_nuevos": 0,
+      "ops_nuevas": 0,
+      "errores_red": 1,
+      "sin_tabla": 0,
+      "emisoras": [],
+      "abortado": null,
+      "duracion_s": 978.7
+    },
     {
       "utc": "2026-12-11T18:41:11+00:00",
       "inicio_id": 1610136,
@@ -1588,30 +1602,11 @@
       "emisoras": [],
       "abortado": "BMV no responde (≥50 % errores en IDs 1,599,236+)",
       "duracion_s": 3551.6
-    },
-    {
-      "utc": "2026-10-30T08:58:45+00:00",
-      "inicio_id": 1599074,
-      "fin_id": 1601673,
-      "ids_revisados": 2600,
-      "pdfs_encontrados": 7,
-      "docs_nuevos": 7,
-      "ops_nuevas": 772,
-      "errores_red": 11,
-      "sin_tabla": 0,
-      "emisoras": [
-        "AMX",
-        "BIMBO",
-        "GMEXICO",
-        "LACOMER",
-        "Q",
-        "WALMEX"
-      ],
-      "abortado": null,
-      "duracion_s": 288.3
     }
   ],
-  "ids_error": [],
+  "ids_error": [
+    1611060
+  ],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
   "backfill_completo_utc": "2026-11-05T10:26:04+00:00"
