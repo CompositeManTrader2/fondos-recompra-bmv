@@ -35,18 +35,18 @@
     "ultima_fecha": "2026-07-24"
   },
   "ALSEA": {
-    "actualizado": "2026-12-15T12:20:57",
+    "actualizado": "2026-12-15T22:05:23",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 20621,
+    "n_operaciones": 20635,
     "nombre": "ALSEA",
-    "ultima_fecha": "2026-12-14"
+    "ultima_fecha": "2026-12-15"
   },
   "ALTERNA": {
-    "actualizado": "2026-12-15T12:20:57",
+    "actualizado": "2026-12-15T22:05:23",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 634,
+    "n_operaciones": 636,
     "nombre": "ALTERNA",
-    "ultima_fecha": "2026-12-14"
+    "ultima_fecha": "2026-12-15"
   },
   "AMX": {
     "actualizado": "2026-12-15T12:20:57",
@@ -315,11 +315,11 @@
     "ultima_fecha": "2026-12-14"
   },
   "GCC": {
-    "actualizado": "2026-12-15T12:20:57",
+    "actualizado": "2026-12-15T22:05:23",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 85583,
+    "n_operaciones": 85702,
     "nombre": "GCC",
-    "ultima_fecha": "2026-12-11"
+    "ultima_fecha": "2026-12-15"
   },
   "GENTERA": {
     "actualizado": "2026-11-04T20:22:35",
@@ -385,11 +385,11 @@
     "ultima_fecha": "2025-03-12"
   },
   "HERDEZ": {
-    "actualizado": "2026-12-11T07:51:22",
+    "actualizado": "2026-12-15T22:05:23",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 2368,
+    "n_operaciones": 2393,
     "nombre": "HERDEZ",
-    "ultima_fecha": "2026-12-10"
+    "ultima_fecha": "2026-12-15"
   },
   "HOTEL": {
     "actualizado": "2026-11-04T22:58:27",
@@ -434,11 +434,11 @@
     "ultima_fecha": "2026-09-04"
   },
   "LAB": {
-    "actualizado": "2026-12-15T12:20:57",
+    "actualizado": "2026-12-15T22:05:23",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 54275,
+    "n_operaciones": 54299,
     "nombre": "LAB",
-    "ultima_fecha": "2026-12-14"
+    "ultima_fecha": "2026-12-15"
   },
   "LACOMER": {
     "actualizado": "2026-12-15T12:20:57",
@@ -630,11 +630,11 @@
     "ultima_fecha": "2026-12-11"
   },
   "VISTA": {
-    "actualizado": "2026-12-15T12:20:57",
+    "actualizado": "2026-12-15T22:05:23",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 127,
+    "n_operaciones": 128,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-12-11"
+    "ultima_fecha": "2026-12-14"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",

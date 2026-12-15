@@ -1,8 +1,29 @@
 {
-  "last_hit_id": 1611778,
+  "last_hit_id": 1612197,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-15T12:22:07+00:00",
+  "last_run_utc": "2026-12-15T22:06:19+00:00",
   "runs": [
+    {
+      "utc": "2026-12-15T22:06:19+00:00",
+      "inicio_id": 1610979,
+      "fin_id": 1613778,
+      "ids_revisados": 2766,
+      "pdfs_encontrados": 7,
+      "docs_nuevos": 7,
+      "ops_nuevas": 185,
+      "errores_red": 0,
+      "sin_tabla": 0,
+      "emisoras": [
+        "ALSEA",
+        "ALTERNA",
+        "GCC",
+        "HERDEZ",
+        "LAB",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 309.1
+    },
     {
       "utc": "2026-12-15T12:22:07+00:00",
       "inicio_id": 1610504,
@@ -1597,20 +1618,6 @@
       "emisoras": [],
       "abortado": null,
       "duracion_s": 334.4
-    },
-    {
-      "utc": "2026-11-02T23:15:46+00:00",
-      "inicio_id": 1599779,
-      "fin_id": 1602178,
-      "ids_revisados": 2407,
-      "pdfs_encontrados": 0,
-      "docs_nuevos": 0,
-      "ops_nuevas": 0,
-      "errores_red": 15,
-      "sin_tabla": 0,
-      "emisoras": [],
-      "abortado": null,
-      "duracion_s": 264.5
     }
   ],
   "ids_error": [],
