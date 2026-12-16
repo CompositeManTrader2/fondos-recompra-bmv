@@ -1,8 +1,35 @@
 {
-  "last_hit_id": 1612364,
+  "last_hit_id": 1612841,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-16T13:46:33+00:00",
+  "last_run_utc": "2026-12-16T22:50:12+00:00",
   "runs": [
+    {
+      "utc": "2026-12-16T22:50:12+00:00",
+      "inicio_id": 1611565,
+      "fin_id": 1614364,
+      "ids_revisados": 2772,
+      "pdfs_encontrados": 12,
+      "docs_nuevos": 12,
+      "ops_nuevas": 487,
+      "errores_red": 0,
+      "sin_tabla": 0,
+      "emisoras": [
+        "BBAJIO",
+        "FEXI",
+        "GCC",
+        "HERDEZ",
+        "LAB",
+        "LACOMER",
+        "MEGA",
+        "NEMAK",
+        "NEXT",
+        "PINFRA",
+        "Q",
+        "SPORT"
+      ],
+      "abortado": null,
+      "duracion_s": 311.4
+    },
     {
       "utc": "2026-12-16T13:46:33+00:00",
       "inicio_id": 1611494,
@@ -1602,44 +1629,9 @@
       ],
       "abortado": null,
       "duracion_s": 18007.8
-    },
-    {
-      "utc": "2026-11-04T09:54:28+00:00",
-      "inicio_id": 1600312,
-      "fin_id": 1602911,
-      "ids_revisados": 2595,
-      "pdfs_encontrados": 9,
-      "docs_nuevos": 9,
-      "ops_nuevas": 694,
-      "errores_red": 4,
-      "sin_tabla": 0,
-      "emisoras": [
-        "ACTINVR",
-        "ALTERNA",
-        "AMX",
-        "BIMBO",
-        "GCC",
-        "GMEXICO",
-        "LAB",
-        "SPORT",
-        "WALMEX"
-      ],
-      "abortado": null,
-      "duracion_s": 293.4
     }
   ],
-  "ids_error": [
-    1613776,
-    1613777,
-    1613778,
-    1613779,
-    1613781,
-    1613782,
-    1613783,
-    1613784,
-    1613786,
-    1613787
-  ],
+  "ids_error": [],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
   "backfill_completo_utc": "2026-11-05T10:26:04+00:00"
