@@ -1,8 +1,25 @@
 {
-  "last_hit_id": 1612293,
+  "last_hit_id": 1612364,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-16T07:36:37+00:00",
+  "last_run_utc": "2026-12-16T13:46:33+00:00",
   "runs": [
+    {
+      "utc": "2026-12-16T13:46:33+00:00",
+      "inicio_id": 1611494,
+      "fin_id": 1613893,
+      "ids_revisados": 2385,
+      "pdfs_encontrados": 2,
+      "docs_nuevos": 2,
+      "ops_nuevas": 2,
+      "errores_red": 10,
+      "sin_tabla": 0,
+      "emisoras": [
+        "VINTE",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 266.8
+    },
     {
       "utc": "2026-12-16T07:36:37+00:00",
       "inicio_id": 1611398,
@@ -1609,51 +1626,19 @@
       ],
       "abortado": null,
       "duracion_s": 293.4
-    },
-    {
-      "utc": "2026-11-03T21:27:05+00:00",
-      "inicio_id": 1599779,
-      "fin_id": 1607178,
-      "ids_revisados": 7386,
-      "pdfs_encontrados": 3,
-      "docs_nuevos": 3,
-      "ops_nuevas": 264,
-      "errores_red": 11,
-      "sin_tabla": 0,
-      "emisoras": [
-        "GCC",
-        "HERDEZ",
-        "ORBIA"
-      ],
-      "abortado": null,
-      "duracion_s": 887.8
     }
   ],
   "ids_error": [
-    1612571,
-    1612572,
-    1612573,
-    1612574,
-    1612575,
-    1612576,
-    1612577,
-    1612578,
-    1612579,
-    1612580,
-    1612581,
-    1612582,
-    1613655,
-    1613661,
-    1613664,
-    1613666,
-    1613667,
-    1613668,
-    1613669,
-    1613670,
-    1613671,
-    1613672,
-    1613673,
-    1613675
+    1613776,
+    1613777,
+    1613778,
+    1613779,
+    1613781,
+    1613782,
+    1613783,
+    1613784,
+    1613786,
+    1613787
   ],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
