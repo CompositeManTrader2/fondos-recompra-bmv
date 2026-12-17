@@ -147,11 +147,11 @@
     "ultima_fecha": "2026-06-10"
   },
   "CMOCTEZ": {
-    "actualizado": "2026-12-16T07:35:14",
+    "actualizado": "2026-12-17T19:58:13",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 464,
+    "n_operaciones": 465,
     "nombre": "CMOCTEZ",
-    "ultima_fecha": "2026-12-15"
+    "ultima_fecha": "2026-12-16"
   },
   "CMR": {
     "actualizado": "2026-11-06T10:51:04",
@@ -161,11 +161,11 @@
     "ultima_fecha": "2023-12-29"
   },
   "CULTIBA": {
-    "actualizado": "2026-11-27T00:05:50",
+    "actualizado": "2026-12-17T19:58:13",
     "creado": "2026-09-30T20:24:38",
-    "n_operaciones": 443,
+    "n_operaciones": 444,
     "nombre": "CULTIBA",
-    "ultima_fecha": "2026-11-25"
+    "ultima_fecha": "2026-12-16"
   },
   "CYDSASA": {
     "actualizado": "2026-11-27T23:46:21",
@@ -203,11 +203,11 @@
     "ultima_fecha": "2026-11-23"
   },
   "FEXI": {
-    "actualizado": "2026-12-16T22:48:58",
+    "actualizado": "2026-12-17T19:58:13",
     "creado": "2026-11-06T10:01:24",
-    "n_operaciones": 4322,
+    "n_operaciones": 4355,
     "nombre": "FEXI",
-    "ultima_fecha": "2026-12-15"
+    "ultima_fecha": "2026-12-16"
   },
   "FIBRAHD": {
     "actualizado": "2026-11-06T10:12:22",
@@ -455,11 +455,11 @@
     "ultima_fecha": "2026-12-09"
   },
   "LIVEPOL": {
-    "actualizado": "2026-11-17T23:17:54",
+    "actualizado": "2026-12-17T19:58:12",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 45062,
+    "n_operaciones": 45063,
     "nombre": "LIVEPOL",
-    "ultima_fecha": "2026-11-13"
+    "ultima_fecha": "2026-12-16"
   },
   "MEDICA": {
     "actualizado": "2026-11-06T10:51:09",
@@ -511,11 +511,11 @@
     "ultima_fecha": "2023-05-15"
   },
   "PINFRA": {
-    "actualizado": "2026-12-16T22:48:58",
+    "actualizado": "2026-12-17T19:58:13",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 52096,
+    "n_operaciones": 52125,
     "nombre": "PINFRA",
-    "ultima_fecha": "2026-12-15"
+    "ultima_fecha": "2026-12-16"
   },
   "PV": {
     "actualizado": "2026-09-30T22:00:15",
@@ -623,18 +623,18 @@
     "ultima_fecha": "2025-03-31"
   },
   "VINTE": {
-    "actualizado": "2026-12-16T13:45:34",
+    "actualizado": "2026-12-17T19:58:12",
     "creado": "2026-09-29T18:48:18",
-    "n_operaciones": 263,
+    "n_operaciones": 264,
     "nombre": "VINTE",
-    "ultima_fecha": "2026-12-15"
+    "ultima_fecha": "2026-12-16"
   },
   "VISTA": {
-    "actualizado": "2026-12-16T13:45:34",
+    "actualizado": "2026-12-17T19:58:12",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 129,
+    "n_operaciones": 130,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-12-15"
+    "ultima_fecha": "2026-12-16"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",
