@@ -35,11 +35,11 @@
     "ultima_fecha": "2026-07-24"
   },
   "ALSEA": {
-    "actualizado": "2026-12-15T22:05:23",
+    "actualizado": "2026-12-17T08:50:58",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 20635,
+    "n_operaciones": 20694,
     "nombre": "ALSEA",
-    "ultima_fecha": "2026-12-15"
+    "ultima_fecha": "2026-12-16"
   },
   "ALTERNA": {
     "actualizado": "2026-12-15T22:05:23",
@@ -49,11 +49,11 @@
     "ultima_fecha": "2026-12-15"
   },
   "AMX": {
-    "actualizado": "2026-12-16T07:35:14",
+    "actualizado": "2026-12-17T08:50:58",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 24673,
+    "n_operaciones": 24694,
     "nombre": "AMX",
-    "ultima_fecha": "2026-12-15"
+    "ultima_fecha": "2026-12-16"
   },
   "ARA": {
     "actualizado": "2026-11-06T10:51:03",
@@ -308,11 +308,11 @@
     "ultima_fecha": "2026-08-20"
   },
   "GCARSO": {
-    "actualizado": "2026-12-16T07:35:14",
+    "actualizado": "2026-12-17T08:50:58",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 3310,
+    "n_operaciones": 3311,
     "nombre": "GCARSO",
-    "ultima_fecha": "2026-12-15"
+    "ultima_fecha": "2026-12-16"
   },
   "GCC": {
     "actualizado": "2026-12-16T22:48:59",
