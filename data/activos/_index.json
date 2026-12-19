@@ -147,11 +147,11 @@
     "ultima_fecha": "2026-06-10"
   },
   "CMOCTEZ": {
-    "actualizado": "2026-12-17T19:58:13",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 465,
+    "n_operaciones": 466,
     "nombre": "CMOCTEZ",
-    "ultima_fecha": "2026-12-16"
+    "ultima_fecha": "2026-12-17"
   },
   "CMR": {
     "actualizado": "2026-11-06T10:51:04",
@@ -203,11 +203,11 @@
     "ultima_fecha": "2026-11-23"
   },
   "FEXI": {
-    "actualizado": "2026-12-17T19:58:13",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-11-06T10:01:24",
-    "n_operaciones": 4355,
+    "n_operaciones": 4363,
     "nombre": "FEXI",
-    "ultima_fecha": "2026-12-16"
+    "ultima_fecha": "2026-12-17"
   },
   "FIBRAHD": {
     "actualizado": "2026-11-06T10:12:22",
@@ -266,11 +266,11 @@
     "ultima_fecha": "2022-06-27"
   },
   "FPLUS": {
-    "actualizado": "2026-12-10T05:58:47",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-11-06T09:58:24",
-    "n_operaciones": 10053,
+    "n_operaciones": 10064,
     "nombre": "FPLUS",
-    "ultima_fecha": "2026-12-09"
+    "ultima_fecha": "2026-12-17"
   },
   "FRAGUA": {
     "actualizado": "2026-11-06T10:51:06",
@@ -315,11 +315,11 @@
     "ultima_fecha": "2026-12-16"
   },
   "GCC": {
-    "actualizado": "2026-12-18T08:45:22",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 85893,
+    "n_operaciones": 86007,
     "nombre": "GCC",
-    "ultima_fecha": "2026-12-17"
+    "ultima_fecha": "2026-12-18"
   },
   "GENTERA": {
     "actualizado": "2026-11-04T20:22:35",
@@ -329,11 +329,11 @@
     "ultima_fecha": "2023-07-10"
   },
   "GFINBUR": {
-    "actualizado": "2026-11-06T10:51:07",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 6804,
+    "n_operaciones": 6833,
     "nombre": "GFINBUR",
-    "ultima_fecha": "2026-10-09"
+    "ultima_fecha": "2026-12-18"
   },
   "GFNORTE": {
     "actualizado": "2026-11-06T10:51:07",
@@ -350,11 +350,11 @@
     "ultima_fecha": "2026-09-15"
   },
   "GMEXICO": {
-    "actualizado": "2026-12-08T04:38:32",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 13198,
+    "n_operaciones": 14176,
     "nombre": "GMEXICO",
-    "ultima_fecha": "2026-12-07"
+    "ultima_fecha": "2026-12-18"
   },
   "GMXT": {
     "actualizado": "2026-11-06T10:51:08",
@@ -434,11 +434,11 @@
     "ultima_fecha": "2026-09-04"
   },
   "LAB": {
-    "actualizado": "2026-12-18T08:45:22",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 54399,
+    "n_operaciones": 54436,
     "nombre": "LAB",
-    "ultima_fecha": "2026-12-17"
+    "ultima_fecha": "2026-12-18"
   },
   "LACOMER": {
     "actualizado": "2026-12-16T22:48:59",
@@ -469,11 +469,11 @@
     "ultima_fecha": "2025-12-19"
   },
   "MEGA": {
-    "actualizado": "2026-12-16T22:48:59",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 8312,
+    "n_operaciones": 8314,
     "nombre": "MEGA",
-    "ultima_fecha": "2026-12-16"
+    "ultima_fecha": "2026-12-17"
   },
   "MONEX": {
     "actualizado": "2026-11-04T18:19:19",
@@ -483,18 +483,18 @@
     "ultima_fecha": "2022-07-29"
   },
   "NEMAK": {
-    "actualizado": "2026-12-18T08:45:22",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 527,
+    "n_operaciones": 528,
     "nombre": "NEMAK",
-    "ultima_fecha": "2026-12-17"
+    "ultima_fecha": "2026-12-18"
   },
   "NEXT": {
-    "actualizado": "2026-12-16T22:48:59",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-11-06T10:32:00",
-    "n_operaciones": 65,
+    "n_operaciones": 67,
     "nombre": "NEXT",
-    "ultima_fecha": "2026-12-16"
+    "ultima_fecha": "2026-12-18"
   },
   "ORBIA": {
     "actualizado": "2026-12-04T03:35:40",
@@ -525,11 +525,11 @@
     "ultima_fecha": "2026-06-18"
   },
   "Q": {
-    "actualizado": "2026-12-18T08:45:22",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 129629,
+    "n_operaciones": 129726,
     "nombre": "Q",
-    "ultima_fecha": "2026-12-16"
+    "ultima_fecha": "2026-12-17"
   },
   "R": {
     "actualizado": "2026-11-11T22:14:14",
@@ -630,11 +630,11 @@
     "ultima_fecha": "2026-12-16"
   },
   "VISTA": {
-    "actualizado": "2026-12-17T19:58:12",
+    "actualizado": "2026-12-19T08:30:12",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 130,
+    "n_operaciones": 131,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-12-16"
+    "ultima_fecha": "2026-12-17"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",
