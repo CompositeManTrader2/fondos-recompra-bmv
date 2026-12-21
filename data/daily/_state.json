@@ -1,8 +1,36 @@
 {
-  "last_hit_id": 1613656,
+  "last_hit_id": 1614178,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-19T08:31:43+00:00",
+  "last_run_utc": "2026-12-21T22:49:23+00:00",
   "runs": [
+    {
+      "utc": "2026-12-21T22:49:23+00:00",
+      "inicio_id": 1612857,
+      "fin_id": 1615856,
+      "ids_revisados": 2969,
+      "pdfs_encontrados": 17,
+      "docs_nuevos": 17,
+      "ops_nuevas": 747,
+      "errores_red": 3,
+      "sin_tabla": 0,
+      "emisoras": [
+        "ACTINVR",
+        "ALSEA",
+        "ALTERNA",
+        "FEXI",
+        "FPLUS",
+        "GCC",
+        "HERDEZ",
+        "ICH",
+        "KIMBER",
+        "LAB",
+        "Q",
+        "SPORT",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 318.1
+    },
     {
       "utc": "2026-12-19T08:31:43+00:00",
       "inicio_id": 1612454,
@@ -1413,30 +1441,13 @@
       ],
       "abortado": null,
       "duracion_s": 120.5
-    },
-    {
-      "utc": "2026-11-05T21:33:55+00:00",
-      "inicio_id": 1600794,
-      "fin_id": 1603593,
-      "ids_revisados": 2830,
-      "pdfs_encontrados": 6,
-      "docs_nuevos": 6,
-      "ops_nuevas": 541,
-      "errores_red": 0,
-      "sin_tabla": 0,
-      "emisoras": [
-        "ACTINVR",
-        "BOLSA",
-        "GCC",
-        "LAB",
-        "PINFRA",
-        "VINTE"
-      ],
-      "abortado": null,
-      "duracion_s": 127.7
     }
   ],
-  "ids_error": [],
+  "ids_error": [
+    1615258,
+    1615262,
+    1615264
+  ],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
   "backfill_completo_utc": "2026-11-05T10:26:04+00:00"
