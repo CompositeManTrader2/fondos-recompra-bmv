@@ -147,11 +147,11 @@
     "ultima_fecha": "2026-06-10"
   },
   "CMOCTEZ": {
-    "actualizado": "2026-12-19T08:30:12",
+    "actualizado": "2026-12-22T09:30:24",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 466,
+    "n_operaciones": 467,
     "nombre": "CMOCTEZ",
-    "ultima_fecha": "2026-12-17"
+    "ultima_fecha": "2026-12-21"
   },
   "CMR": {
     "actualizado": "2026-11-06T10:51:04",
@@ -203,11 +203,11 @@
     "ultima_fecha": "2026-11-23"
   },
   "FEXI": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-22T09:30:24",
     "creado": "2026-11-06T10:01:24",
-    "n_operaciones": 4381,
+    "n_operaciones": 4396,
     "nombre": "FEXI",
-    "ultima_fecha": "2026-12-18"
+    "ultima_fecha": "2026-12-21"
   },
   "FIBRAHD": {
     "actualizado": "2026-11-06T10:12:22",
@@ -490,11 +490,11 @@
     "ultima_fecha": "2026-12-18"
   },
   "NEXT": {
-    "actualizado": "2026-12-19T08:30:12",
+    "actualizado": "2026-12-22T09:30:24",
     "creado": "2026-11-06T10:32:00",
-    "n_operaciones": 67,
+    "n_operaciones": 68,
     "nombre": "NEXT",
-    "ultima_fecha": "2026-12-18"
+    "ultima_fecha": "2026-12-21"
   },
   "ORBIA": {
     "actualizado": "2026-12-04T03:35:40",
