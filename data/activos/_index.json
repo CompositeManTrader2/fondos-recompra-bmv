@@ -217,11 +217,11 @@
     "ultima_fecha": "2024-02-01"
   },
   "FIBRAUP": {
-    "actualizado": "2026-11-06T10:51:05",
+    "actualizado": "2026-12-22T21:03:39",
     "creado": "2026-11-06T10:15:25",
-    "n_operaciones": 77,
+    "n_operaciones": 80,
     "nombre": "FIBRAUP",
-    "ultima_fecha": "2025-05-20"
+    "ultima_fecha": "2026-12-21"
   },
   "FINAMEX": {
     "actualizado": "2026-11-06T10:08:45",
@@ -399,11 +399,11 @@
     "ultima_fecha": "2024-05-23"
   },
   "ICH": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-22T21:03:39",
     "creado": "2026-05-15T16:39:50",
-    "n_operaciones": 6732,
+    "n_operaciones": 6736,
     "nombre": "ICH",
-    "ultima_fecha": "2026-12-18"
+    "ultima_fecha": "2026-12-21"
   },
   "IDEAL": {
     "actualizado": "2026-12-11T07:51:22",
@@ -434,11 +434,11 @@
     "ultima_fecha": "2026-09-04"
   },
   "LAB": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-22T21:03:39",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 54452,
+    "n_operaciones": 54470,
     "nombre": "LAB",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "LACOMER": {
     "actualizado": "2026-12-16T22:48:59",
@@ -469,11 +469,11 @@
     "ultima_fecha": "2025-12-19"
   },
   "MEGA": {
-    "actualizado": "2026-12-19T08:30:12",
+    "actualizado": "2026-12-22T21:03:39",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 8314,
+    "n_operaciones": 8316,
     "nombre": "MEGA",
-    "ultima_fecha": "2026-12-17"
+    "ultima_fecha": "2026-12-21"
   },
   "MONEX": {
     "actualizado": "2026-11-04T18:19:19",
@@ -483,11 +483,11 @@
     "ultima_fecha": "2022-07-29"
   },
   "NEMAK": {
-    "actualizado": "2026-12-19T08:30:12",
+    "actualizado": "2026-12-22T21:03:39",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 528,
+    "n_operaciones": 529,
     "nombre": "NEMAK",
-    "ultima_fecha": "2026-12-18"
+    "ultima_fecha": "2026-12-21"
   },
   "NEXT": {
     "actualizado": "2026-12-22T09:30:24",
@@ -511,11 +511,11 @@
     "ultima_fecha": "2023-05-15"
   },
   "PINFRA": {
-    "actualizado": "2026-12-17T19:58:13",
+    "actualizado": "2026-12-22T21:03:39",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 52125,
+    "n_operaciones": 52148,
     "nombre": "PINFRA",
-    "ultima_fecha": "2026-12-16"
+    "ultima_fecha": "2026-12-21"
   },
   "PV": {
     "actualizado": "2026-09-30T22:00:15",
@@ -525,11 +525,11 @@
     "ultima_fecha": "2026-06-18"
   },
   "Q": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-22T21:03:39",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 129878,
+    "n_operaciones": 129971,
     "nombre": "Q",
-    "ultima_fecha": "2026-12-18"
+    "ultima_fecha": "2026-12-21"
   },
   "R": {
     "actualizado": "2026-11-11T22:14:14",
@@ -546,11 +546,11 @@
     "ultima_fecha": "2026-06-12"
   },
   "SIMEC": {
-    "actualizado": "2026-12-15T12:20:57",
+    "actualizado": "2026-12-22T21:03:39",
     "creado": "2026-05-15T17:12:53",
-    "n_operaciones": 2862,
+    "n_operaciones": 2864,
     "nombre": "SIMEC",
-    "ultima_fecha": "2026-12-11"
+    "ultima_fecha": "2026-12-21"
   },
   "SITES": {
     "actualizado": "2026-11-04T16:20:10",
@@ -630,11 +630,11 @@
     "ultima_fecha": "2026-12-16"
   },
   "VISTA": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-22T21:03:39",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 132,
+    "n_operaciones": 133,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-12-18"
+    "ultima_fecha": "2026-12-21"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",
