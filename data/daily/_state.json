@@ -1,8 +1,31 @@
 {
-  "last_hit_id": 1614490,
+  "last_hit_id": 1614570,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-22T21:04:48+00:00",
+  "last_run_utc": "2026-12-23T09:08:24+00:00",
   "runs": [
+    {
+      "utc": "2026-12-23T09:08:24+00:00",
+      "inicio_id": 1613691,
+      "fin_id": 1616090,
+      "ids_revisados": 2371,
+      "pdfs_encontrados": 8,
+      "docs_nuevos": 8,
+      "ops_nuevas": 75,
+      "errores_red": 0,
+      "sin_tabla": 0,
+      "emisoras": [
+        "ACTINVR",
+        "CMOCTEZ",
+        "FEXI",
+        "FIBRAUP",
+        "GCC",
+        "HERDEZ",
+        "NEXT",
+        "SPORT"
+      ],
+      "abortado": null,
+      "duracion_s": 423.6
+    },
     {
       "utc": "2026-12-22T21:04:48+00:00",
       "inicio_id": 1613451,
@@ -1341,42 +1364,6 @@
       "emisoras": [],
       "abortado": null,
       "duracion_s": 262.7
-    },
-    {
-      "utc": "2026-11-09T23:56:58+00:00",
-      "inicio_id": 1601336,
-      "fin_id": 1604135,
-      "ids_revisados": 2768,
-      "pdfs_encontrados": 31,
-      "docs_nuevos": 31,
-      "ops_nuevas": 1481,
-      "errores_red": 0,
-      "sin_tabla": 0,
-      "emisoras": [
-        "AC",
-        "ACTINVR",
-        "ALSEA",
-        "AMX",
-        "BIMBO",
-        "CMOCTEZ",
-        "CYDSASA",
-        "FEXI",
-        "FPLUS",
-        "GCC",
-        "GMEXICO",
-        "HERDEZ",
-        "LAB",
-        "NEMAK",
-        "NEXT",
-        "ORBIA",
-        "SPORT",
-        "STORAGE",
-        "VINTE",
-        "VISTA",
-        "WALMEX"
-      ],
-      "abortado": null,
-      "duracion_s": 319.6
     }
   ],
   "ids_error": [],

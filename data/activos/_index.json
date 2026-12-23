@@ -7,11 +7,11 @@
     "ultima_fecha": "2026-11-24"
   },
   "ACTINVR": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-23T09:07:10",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 1234,
+    "n_operaciones": 1235,
     "nombre": "ACTINVR",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "AGUA": {
     "actualizado": "2026-12-15T12:20:56",
@@ -147,11 +147,11 @@
     "ultima_fecha": "2026-06-10"
   },
   "CMOCTEZ": {
-    "actualizado": "2026-12-22T09:30:24",
+    "actualizado": "2026-12-23T09:07:10",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 467,
+    "n_operaciones": 468,
     "nombre": "CMOCTEZ",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "CMR": {
     "actualizado": "2026-11-06T10:51:04",
@@ -203,11 +203,11 @@
     "ultima_fecha": "2026-11-23"
   },
   "FEXI": {
-    "actualizado": "2026-12-22T09:30:24",
+    "actualizado": "2026-12-23T09:07:10",
     "creado": "2026-11-06T10:01:24",
-    "n_operaciones": 4396,
+    "n_operaciones": 4412,
     "nombre": "FEXI",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "FIBRAHD": {
     "actualizado": "2026-11-06T10:12:22",
@@ -217,11 +217,11 @@
     "ultima_fecha": "2024-02-01"
   },
   "FIBRAUP": {
-    "actualizado": "2026-12-22T21:03:39",
+    "actualizado": "2026-12-23T09:07:10",
     "creado": "2026-11-06T10:15:25",
-    "n_operaciones": 80,
+    "n_operaciones": 83,
     "nombre": "FIBRAUP",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "FINAMEX": {
     "actualizado": "2026-11-06T10:08:45",
@@ -315,11 +315,11 @@
     "ultima_fecha": "2026-12-16"
   },
   "GCC": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-23T09:07:10",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 86100,
+    "n_operaciones": 86134,
     "nombre": "GCC",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "GENTERA": {
     "actualizado": "2026-11-04T20:22:35",
@@ -385,11 +385,11 @@
     "ultima_fecha": "2025-03-12"
   },
   "HERDEZ": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-23T09:07:10",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 2407,
+    "n_operaciones": 2411,
     "nombre": "HERDEZ",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "HOTEL": {
     "actualizado": "2026-11-04T22:58:27",
@@ -490,11 +490,11 @@
     "ultima_fecha": "2026-12-21"
   },
   "NEXT": {
-    "actualizado": "2026-12-22T09:30:24",
+    "actualizado": "2026-12-23T09:07:10",
     "creado": "2026-11-06T10:32:00",
-    "n_operaciones": 68,
+    "n_operaciones": 69,
     "nombre": "NEXT",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "ORBIA": {
     "actualizado": "2026-12-04T03:35:40",
@@ -574,11 +574,11 @@
     "ultima_fecha": "2023-10-02"
   },
   "SPORT": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-23T09:07:10",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 4070,
+    "n_operaciones": 4085,
     "nombre": "SPORT",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "STORAGE": {
     "actualizado": "2026-12-09T01:28:59",
