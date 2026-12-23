@@ -266,11 +266,11 @@
     "ultima_fecha": "2022-06-27"
   },
   "FPLUS": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-23T20:56:26",
     "creado": "2026-11-06T09:58:24",
-    "n_operaciones": 10090,
+    "n_operaciones": 10127,
     "nombre": "FPLUS",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "FRAGUA": {
     "actualizado": "2026-11-06T10:51:06",
@@ -399,11 +399,11 @@
     "ultima_fecha": "2024-05-23"
   },
   "ICH": {
-    "actualizado": "2026-12-22T21:03:39",
+    "actualizado": "2026-12-23T20:56:26",
     "creado": "2026-05-15T16:39:50",
-    "n_operaciones": 6736,
+    "n_operaciones": 6738,
     "nombre": "ICH",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "IDEAL": {
     "actualizado": "2026-12-11T07:51:22",
@@ -483,11 +483,11 @@
     "ultima_fecha": "2022-07-29"
   },
   "NEMAK": {
-    "actualizado": "2026-12-22T21:03:39",
+    "actualizado": "2026-12-23T20:56:26",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 529,
+    "n_operaciones": 530,
     "nombre": "NEMAK",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "NEXT": {
     "actualizado": "2026-12-23T09:07:10",
@@ -546,11 +546,11 @@
     "ultima_fecha": "2026-06-12"
   },
   "SIMEC": {
-    "actualizado": "2026-12-22T21:03:39",
+    "actualizado": "2026-12-23T20:56:26",
     "creado": "2026-05-15T17:12:53",
-    "n_operaciones": 2864,
+    "n_operaciones": 2867,
     "nombre": "SIMEC",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "SITES": {
     "actualizado": "2026-11-04T16:20:10",
@@ -623,18 +623,18 @@
     "ultima_fecha": "2025-03-31"
   },
   "VINTE": {
-    "actualizado": "2026-12-17T19:58:12",
+    "actualizado": "2026-12-23T20:56:26",
     "creado": "2026-09-29T18:48:18",
-    "n_operaciones": 264,
+    "n_operaciones": 265,
     "nombre": "VINTE",
-    "ultima_fecha": "2026-12-16"
+    "ultima_fecha": "2026-12-22"
   },
   "VISTA": {
-    "actualizado": "2026-12-22T21:03:39",
+    "actualizado": "2026-12-23T20:56:26",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 133,
+    "n_operaciones": 134,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-22"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",

@@ -1,8 +1,29 @@
 {
-  "last_hit_id": 1614570,
+  "last_hit_id": 1614850,
   "frontier_gap": 1500,
-  "last_run_utc": "2026-12-23T09:08:24+00:00",
+  "last_run_utc": "2026-12-23T20:58:08+00:00",
   "runs": [
+    {
+      "utc": "2026-12-23T20:58:08+00:00",
+      "inicio_id": 1613771,
+      "fin_id": 1616370,
+      "ids_revisados": 2566,
+      "pdfs_encontrados": 6,
+      "docs_nuevos": 6,
+      "ops_nuevas": 45,
+      "errores_red": 0,
+      "sin_tabla": 0,
+      "emisoras": [
+        "FPLUS",
+        "ICH",
+        "NEMAK",
+        "SIMEC",
+        "VINTE",
+        "VISTA"
+      ],
+      "abortado": null,
+      "duracion_s": 292.9
+    },
     {
       "utc": "2026-12-23T09:08:24+00:00",
       "inicio_id": 1613691,
@@ -1350,20 +1371,6 @@
       ],
       "abortado": null,
       "duracion_s": 412.5
-    },
-    {
-      "utc": "2026-11-10T10:21:50+00:00",
-      "inicio_id": 1601758,
-      "fin_id": 1604157,
-      "ids_revisados": 2354,
-      "pdfs_encontrados": 0,
-      "docs_nuevos": 0,
-      "ops_nuevas": 0,
-      "errores_red": 6,
-      "sin_tabla": 0,
-      "emisoras": [],
-      "abortado": null,
-      "duracion_s": 262.7
     }
   ],
   "ids_error": [],
