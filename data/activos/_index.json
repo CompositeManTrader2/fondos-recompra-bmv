@@ -35,25 +35,25 @@
     "ultima_fecha": "2026-07-24"
   },
   "ALSEA": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 20817,
+    "n_operaciones": 20839,
     "nombre": "ALSEA",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-24"
   },
   "ALTERNA": {
-    "actualizado": "2026-12-21T22:47:50",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 638,
+    "n_operaciones": 640,
     "nombre": "ALTERNA",
-    "ultima_fecha": "2026-12-21"
+    "ultima_fecha": "2026-12-23"
   },
   "AMX": {
-    "actualizado": "2026-12-18T08:45:22",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 24703,
+    "n_operaciones": 24705,
     "nombre": "AMX",
-    "ultima_fecha": "2026-12-17"
+    "ultima_fecha": "2026-12-24"
   },
   "ARA": {
     "actualizado": "2026-11-06T10:51:03",
@@ -203,11 +203,11 @@
     "ultima_fecha": "2026-11-23"
   },
   "FEXI": {
-    "actualizado": "2026-12-24T09:16:57",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-11-06T10:01:24",
-    "n_operaciones": 4417,
+    "n_operaciones": 4422,
     "nombre": "FEXI",
-    "ultima_fecha": "2026-12-23"
+    "ultima_fecha": "2026-12-24"
   },
   "FIBRAHD": {
     "actualizado": "2026-11-06T10:12:22",
@@ -217,11 +217,11 @@
     "ultima_fecha": "2024-02-01"
   },
   "FIBRAUP": {
-    "actualizado": "2026-12-23T09:07:10",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-11-06T10:15:25",
-    "n_operaciones": 83,
+    "n_operaciones": 89,
     "nombre": "FIBRAUP",
-    "ultima_fecha": "2026-12-22"
+    "ultima_fecha": "2026-12-23"
   },
   "FINAMEX": {
     "actualizado": "2026-11-06T10:08:45",
@@ -266,11 +266,11 @@
     "ultima_fecha": "2022-06-27"
   },
   "FPLUS": {
-    "actualizado": "2026-12-23T20:56:26",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-11-06T09:58:24",
-    "n_operaciones": 10127,
+    "n_operaciones": 10138,
     "nombre": "FPLUS",
-    "ultima_fecha": "2026-12-22"
+    "ultima_fecha": "2026-12-24"
   },
   "FRAGUA": {
     "actualizado": "2026-11-06T10:51:06",
@@ -315,11 +315,11 @@
     "ultima_fecha": "2026-12-16"
   },
   "GCC": {
-    "actualizado": "2026-12-23T09:07:10",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 86134,
+    "n_operaciones": 86174,
     "nombre": "GCC",
-    "ultima_fecha": "2026-12-22"
+    "ultima_fecha": "2026-12-23"
   },
   "GENTERA": {
     "actualizado": "2026-11-04T20:22:35",
@@ -399,11 +399,11 @@
     "ultima_fecha": "2024-05-23"
   },
   "ICH": {
-    "actualizado": "2026-12-23T20:56:26",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-05-15T16:39:50",
-    "n_operaciones": 6738,
+    "n_operaciones": 6750,
     "nombre": "ICH",
-    "ultima_fecha": "2026-12-22"
+    "ultima_fecha": "2026-12-23"
   },
   "IDEAL": {
     "actualizado": "2026-12-11T07:51:22",
@@ -420,11 +420,11 @@
     "ultima_fecha": "2026-09-04"
   },
   "KIMBER": {
-    "actualizado": "2026-12-24T09:16:57",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 196,
+    "n_operaciones": 197,
     "nombre": "KIMBER",
-    "ultima_fecha": "2026-12-23"
+    "ultima_fecha": "2026-12-24"
   },
   "KUO": {
     "actualizado": "2026-11-05T10:26:04",
@@ -483,11 +483,11 @@
     "ultima_fecha": "2022-07-29"
   },
   "NEMAK": {
-    "actualizado": "2026-12-23T20:56:26",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 530,
+    "n_operaciones": 531,
     "nombre": "NEMAK",
-    "ultima_fecha": "2026-12-22"
+    "ultima_fecha": "2026-12-23"
   },
   "NEXT": {
     "actualizado": "2026-12-24T09:16:57",
@@ -525,11 +525,11 @@
     "ultima_fecha": "2026-06-18"
   },
   "Q": {
-    "actualizado": "2026-12-24T09:16:57",
+    "actualizado": "2026-12-24T20:52:15",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 130102,
+    "n_operaciones": 130252,
     "nombre": "Q",
-    "ultima_fecha": "2026-12-22"
+    "ultima_fecha": "2026-12-23"
   },
   "R": {
     "actualizado": "2026-11-11T22:14:14",
