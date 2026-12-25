@@ -1,8 +1,22 @@
 {
   "last_hit_id": 1615289,
-  "frontier_gap": 3000,
-  "last_run_utc": "2026-12-25T09:31:36+00:00",
+  "frontier_gap": 6000,
+  "last_run_utc": "2026-12-25T20:53:13+00:00",
   "runs": [
+    {
+      "utc": "2026-12-25T20:53:13+00:00",
+      "inicio_id": 1614490,
+      "fin_id": 1618289,
+      "ids_revisados": 3764,
+      "pdfs_encontrados": 0,
+      "docs_nuevos": 0,
+      "ops_nuevas": 0,
+      "errores_red": 6,
+      "sin_tabla": 0,
+      "emisoras": [],
+      "abortado": null,
+      "duracion_s": 370.4
+    },
     {
       "utc": "2026-12-25T09:31:36+00:00",
       "inicio_id": 1614490,
@@ -1342,32 +1356,15 @@
       ],
       "abortado": null,
       "duracion_s": 597.7
-    },
-    {
-      "utc": "2026-11-12T10:15:21+00:00",
-      "inicio_id": 1603302,
-      "fin_id": 1605901,
-      "ids_revisados": 2599,
-      "pdfs_encontrados": 9,
-      "docs_nuevos": 9,
-      "ops_nuevas": 477,
-      "errores_red": 6,
-      "sin_tabla": 0,
-      "emisoras": [
-        "AC",
-        "ACTINVR",
-        "AMX",
-        "CMOCTEZ",
-        "FEXI",
-        "Q",
-        "WALMEX"
-      ],
-      "abortado": null,
-      "duracion_s": 288.5
     }
   ],
   "ids_error": [
-    1615627
+    1616951,
+    1616952,
+    1616953,
+    1616954,
+    1616955,
+    1616957
   ],
   "ultimo_reporte_mensual": "2026-12",
   "backfill": null,
