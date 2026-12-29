@@ -35,18 +35,18 @@
     "ultima_fecha": "2026-07-24"
   },
   "ALSEA": {
-    "actualizado": "2026-12-24T20:52:15",
+    "actualizado": "2026-12-29T00:50:25",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 20839,
+    "n_operaciones": 20885,
     "nombre": "ALSEA",
-    "ultima_fecha": "2026-12-24"
+    "ultima_fecha": "2026-12-28"
   },
   "ALTERNA": {
-    "actualizado": "2026-12-24T20:52:15",
+    "actualizado": "2026-12-29T00:50:26",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 640,
+    "n_operaciones": 643,
     "nombre": "ALTERNA",
-    "ultima_fecha": "2026-12-23"
+    "ultima_fecha": "2026-12-28"
   },
   "AMX": {
     "actualizado": "2026-12-24T20:52:15",
@@ -217,11 +217,11 @@
     "ultima_fecha": "2024-02-01"
   },
   "FIBRAUP": {
-    "actualizado": "2026-12-24T20:52:15",
+    "actualizado": "2026-12-29T00:50:26",
     "creado": "2026-11-06T10:15:25",
-    "n_operaciones": 89,
+    "n_operaciones": 97,
     "nombre": "FIBRAUP",
-    "ultima_fecha": "2026-12-23"
+    "ultima_fecha": "2026-12-28"
   },
   "FINAMEX": {
     "actualizado": "2026-11-06T10:08:45",
@@ -385,11 +385,11 @@
     "ultima_fecha": "2025-03-12"
   },
   "HERDEZ": {
-    "actualizado": "2026-12-23T09:07:10",
+    "actualizado": "2026-12-29T00:50:25",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 2411,
+    "n_operaciones": 2427,
     "nombre": "HERDEZ",
-    "ultima_fecha": "2026-12-22"
+    "ultima_fecha": "2026-12-24"
   },
   "HOTEL": {
     "actualizado": "2026-11-04T22:58:27",
@@ -399,11 +399,11 @@
     "ultima_fecha": "2024-05-23"
   },
   "ICH": {
-    "actualizado": "2026-12-24T20:52:15",
+    "actualizado": "2026-12-29T00:50:25",
     "creado": "2026-05-15T16:39:50",
-    "n_operaciones": 6750,
+    "n_operaciones": 6756,
     "nombre": "ICH",
-    "ultima_fecha": "2026-12-23"
+    "ultima_fecha": "2026-12-24"
   },
   "IDEAL": {
     "actualizado": "2026-12-11T07:51:22",
@@ -420,11 +420,11 @@
     "ultima_fecha": "2026-09-04"
   },
   "KIMBER": {
-    "actualizado": "2026-12-24T20:52:15",
+    "actualizado": "2026-12-29T00:50:26",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 197,
+    "n_operaciones": 199,
     "nombre": "KIMBER",
-    "ultima_fecha": "2026-12-24"
+    "ultima_fecha": "2026-12-28"
   },
   "KUO": {
     "actualizado": "2026-11-05T10:26:04",
@@ -434,11 +434,11 @@
     "ultima_fecha": "2026-09-04"
   },
   "LAB": {
-    "actualizado": "2026-12-24T09:16:57",
+    "actualizado": "2026-12-29T00:50:26",
     "creado": "2026-09-30T18:57:10",
-    "n_operaciones": 54479,
+    "n_operaciones": 54500,
     "nombre": "LAB",
-    "ultima_fecha": "2026-12-23"
+    "ultima_fecha": "2026-12-28"
   },
   "LACOMER": {
     "actualizado": "2026-12-16T22:48:59",
@@ -490,11 +490,11 @@
     "ultima_fecha": "2026-12-23"
   },
   "NEXT": {
-    "actualizado": "2026-12-24T09:16:57",
+    "actualizado": "2026-12-29T00:50:25",
     "creado": "2026-11-06T10:32:00",
-    "n_operaciones": 70,
+    "n_operaciones": 71,
     "nombre": "NEXT",
-    "ultima_fecha": "2026-12-23"
+    "ultima_fecha": "2026-12-28"
   },
   "ORBIA": {
     "actualizado": "2026-12-04T03:35:40",
@@ -546,11 +546,11 @@
     "ultima_fecha": "2026-06-12"
   },
   "SIMEC": {
-    "actualizado": "2026-12-23T20:56:26",
+    "actualizado": "2026-12-29T00:50:25",
     "creado": "2026-05-15T17:12:53",
-    "n_operaciones": 2867,
+    "n_operaciones": 2882,
     "nombre": "SIMEC",
-    "ultima_fecha": "2026-12-22"
+    "ultima_fecha": "2026-12-24"
   },
   "SITES": {
     "actualizado": "2026-11-04T16:20:10",
@@ -630,11 +630,11 @@
     "ultima_fecha": "2026-12-23"
   },
   "VISTA": {
-    "actualizado": "2026-12-24T09:16:57",
+    "actualizado": "2026-12-29T00:50:25",
     "creado": "2026-09-30T22:20:11",
-    "n_operaciones": 135,
+    "n_operaciones": 136,
     "nombre": "VISTA",
-    "ultima_fecha": "2026-12-23"
+    "ultima_fecha": "2026-12-24"
   },
   "WALMEX": {
     "actualizado": "2026-11-27T00:05:51",
