@@ -1,8 +1,22 @@
 {
   "last_hit_id": 1615760,
   "frontier_gap": 24000,
-  "last_run_utc": "2027-01-01T22:43:20+00:00",
+  "last_run_utc": "2027-01-02T10:25:06+00:00",
   "runs": [
+    {
+      "utc": "2027-01-02T10:25:06+00:00",
+      "inicio_id": 1614961,
+      "fin_id": 0,
+      "ids_revisados": 270,
+      "pdfs_encontrados": 0,
+      "docs_nuevos": 0,
+      "ops_nuevas": 0,
+      "errores_red": 270,
+      "sin_tabla": 0,
+      "emisoras": [],
+      "abortado": "presupuesto de tiempo (45.0 min) agotado",
+      "duracion_s": 3226.9
+    },
     {
       "utc": "2027-01-01T22:43:20+00:00",
       "inicio_id": 1614961,
@@ -1263,33 +1277,6 @@
       ],
       "abortado": null,
       "duracion_s": 223.5
-    },
-    {
-      "utc": "2026-11-19T22:50:51+00:00",
-      "inicio_id": 1605253,
-      "fin_id": 1607852,
-      "ids_revisados": 2550,
-      "pdfs_encontrados": 14,
-      "docs_nuevos": 14,
-      "ops_nuevas": 255,
-      "errores_red": 8,
-      "sin_tabla": 0,
-      "emisoras": [
-        "AGUA",
-        "ALSEA",
-        "ALTERNA",
-        "HERDEZ",
-        "LAB",
-        "LACOMER",
-        "NEMAK",
-        "NEXT",
-        "ORBIA",
-        "SPORT",
-        "STORAGE",
-        "VISTA"
-      ],
-      "abortado": null,
-      "duracion_s": 293.7
     }
   ],
   "ids_error": [
